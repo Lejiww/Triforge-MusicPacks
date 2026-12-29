@@ -4,5 +4,5 @@
     "music",
     "sound"
   ],
-  "changes": "MSU-1 / MSU Deluxe music packs (alttp_msu-N.pcm, or .opuz .flac .ogg .opus .wav .mp3): one pack or the tracks of all of them shuffled; listen to the tracks and set the transitions."
+  "changes": "Add a music pack from the game: Options > Audio > Music packs, then choose it as you downloaded it (.zip, .7z, .rar or its folder), or drop it on the game's window. You hear it at once. A button opens the packs' folder, and what you put there shows without starting the game again. A pack can be removed from the page. Needs Triforge 1.10.0."
 }

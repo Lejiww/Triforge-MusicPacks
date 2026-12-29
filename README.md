@@ -4,8 +4,9 @@
 
 **A fan-made mod for [Triforge](https://github.com/Lejiww/Triforge), with no link to Nintendo. There is no music in it: you bring your own packs.**
 
-It plays music packs in place of the game's music: the MSU-1 and MSU Deluxe packs made for randomizers, or a folder of your own files.
+**Add a pack from the game, as you downloaded it, and hear it at once.** It plays music packs in place of the game's music: the MSU-1 and MSU Deluxe packs made for randomizers, or a folder of your own files.
 
+- **Nothing to extract, no folder to look for**: choose a `.zip`, a `.7z`, a `.rar` or a folder, or drop it on the game's window.
 - **One pack, or all of them shuffled**: each track then comes from a pack drawn at random.
 - **Nothing is missing**: a track that no pack has keeps the game's music.
 - **The change from one track to the next as you like it**: a cut, as in the game, or a fade from 0.25 to 4 seconds.
@@ -17,14 +18,13 @@ It asks for nothing on the Internet, and changes nothing in your saves.
 
 ## Get it
 
-In Triforge's launcher, on the **Browse** page. It needs Triforge 1.0.0 or newer.
+In Triforge's launcher, on the **Browse** page. It needs Triforge 1.10.0 or newer.
 
 ## First steps
 
-1. In the launcher, open your profile's page, then **More** and **Open the folder**. Go to `Mods/MusicPacks/Packs`. The mod makes this folder the first
-   time the game starts with it.
-2. Put each pack there, extracted, in a folder of its own. The name of each file ends with the number of its track: `alttp_msu-2.pcm`, `my-pack-2.ogg`.
-3. Start the game again, and choose the pack in **Options > Mods > Music packs**.
+1. In the game, open **Options > Audio > Music packs**.
+2. Choose **Add a music pack...**, then your pack.
+3. That's all: you hear it.
 
 ## The guide
 
@@ -32,7 +32,7 @@ Everything is explained in the **[wiki](https://github.com/Lejiww/Triforge-Music
 
 | Page | What you find there |
 |---|---|
-| [Adding packs](https://github.com/Lejiww/Triforge-MusicPacks/wiki/Adding-Packs) | Where the packs go, and how their files are named |
+| [Adding packs](https://github.com/Lejiww/Triforge-MusicPacks/wiki/Adding-Packs) | From the game, by the window, or in the folder; the names of the files |
 | [Choosing the music](https://github.com/Lejiww/Triforge-MusicPacks/wiki/Choosing-the-Music) | One pack, the shuffle, the volume |
 | [Changes of track](https://github.com/Lejiww/Triforge-MusicPacks/wiki/Changes-of-Track) | The cut and the fades |
 | [The list of tracks](https://github.com/Lejiww/Triforge-MusicPacks/wiki/Track-List) | The 34 tracks of the game and their numbers |
@@ -54,9 +54,8 @@ The first build asks where your Triforge is, and makes its own copy of it in `.t
 `dotnet publish -p:PublishProfile=Triforge` makes the mod's `.tfmod` file. [Building from source](https://github.com/Lejiww/Triforge-MusicPacks/wiki/Building-from-Source)
 says the rest.
 
-All of the code is in `src/MusicPacksMod.cs`. The sound itself is played by Triforge (`Game.Sound.UseMusicPack`,
-[its documentation](https://github.com/Lejiww/Triforge/wiki/GameSound)).
-
+The code is in `src`, in four short files. The sound is played and the archives are read by Triforge
+([GameSound](https://github.com/Lejiww/Triforge/wiki/GameSound), [PlayerFile](https://github.com/Lejiww/Triforge/wiki/PlayerFile)).
 
 ## Questions, bugs, ideas
 
