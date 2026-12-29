@@ -15,6 +15,7 @@ public sealed class MusicPacksMod : Mod
     public override string Name => "Music packs";
     public override Version Version => new(1, 2, 1);
     public override string Author => "Triforge";
+    public override string Website => "https://github.com/Lejiww/Triforge-MusicPacks";
     public override string Description =>
         "MSU-1 / MSU Deluxe music packs: drop each pack's folder in the mod's Packs folder (alttp_msu-N.pcm files, or " +
         ".opuz .flac .ogg .opus .wav .mp3), then play one pack or shuffle the tracks of all of them. Listen to the " +

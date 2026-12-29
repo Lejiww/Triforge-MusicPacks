@@ -1,50 +1,48 @@
+![Music packs](Package/banner.png)
+
 # Music packs
 
-**A fan-made mod for [Triforge](https://github.com/Lejiww/Triforge), with no link to Nintendo. There is no music in it: you bring your own
-packs.**
+**A fan-made mod for [Triforge](https://github.com/Lejiww/Triforge), with no link to Nintendo. There is no music in it: you bring your own packs.**
 
-It plays music packs in place of the game's music: the MSU-1 and MSU Deluxe packs made for randomizers, or a folder of your own files. Play
-one pack, or shuffle the tracks of all of them. A track that no pack has keeps the game's music.
+It plays music packs in place of the game's music: the MSU-1 and MSU Deluxe packs made for randomizers, or a folder of your own files.
+
+- **One pack, or all of them shuffled**: each track then comes from a pack drawn at random.
+- **Nothing is missing**: a track that no pack has keeps the game's music.
+- **The change from one track to the next as you like it**: a cut, as in the game, or a fade from 0.25 to 4 seconds.
+- **Every track heard from the menu**, without going to its place in the game.
+- **MSU Deluxe**: a music for each area and each dungeon, when the pack has it.
+- **Seven formats**, with their loop points: `.pcm` (MSU-1), `.opuz` (zelda3), `.flac`, `.ogg`, `.opus`, `.wav` and `.mp3`.
+
+It asks for nothing on the Internet, and changes nothing in your saves.
 
 ## Get it
 
 In Triforge's launcher, on the **Browse** page. It needs Triforge 1.0.0 or newer.
 
-## Add your packs
+## First steps
 
-1. In the launcher, open your profile's folder (the profile's page, **More**), then `Mods/MusicPacks/Packs`.
-2. Put each pack there, in a folder of its own.
-3. Start the game again.
+1. In the launcher, open your profile's page, then **More** and **Open the folder**. Go to `Mods/MusicPacks/Packs`. The mod makes this folder the first
+   time the game starts with it.
+2. Put each pack there, extracted, in a folder of its own. The name of each file ends with the number of its track: `alttp_msu-2.pcm`, `my-pack-2.ogg`.
+3. Start the game again, and choose the pack in **Options > Mods > Music packs**.
 
-The name of each file ends with the number of its track: `alttp_msu-2.pcm`, `my-pack-2.ogg`. The formats are `.pcm` (MSU-1), `.opuz` (zelda3),
-`.flac`, `.ogg`, `.opus`, `.wav` and `.mp3`. A track goes back to its loop point: the one of the `.pcm` file, the `LOOPSTART` tag, or the
-`smpl` chunk of a `.wav`.
+## The guide
 
-| Track | Where | Track | Where |
-|---|---|---|---|
-| 1 | Title | 11 | File select |
-| 2 | Hyrule Field | 12 | Soldiers |
-| 3 | Rain | 16 | Hyrule Castle |
-| 4 | Bunny | 17 | Light World dungeon |
-| 5 | Lost Woods | 19 | Victory |
-| 6 | Prologue | 20 | Sanctuary |
-| 7 | Kakariko | 21 | Boss |
-| 8 | Mirror warp | 22 | Dark World dungeon |
-| 9 | Dark World | 33 | Ending |
-| 10 | Master Sword | 34 | Credits |
+Everything is explained in the **[wiki](https://github.com/Lejiww/Triforge-MusicPacks/wiki)**:
 
-From 35 on, the tracks are those of an MSU Deluxe pack: one for each area or dungeon.
-
-## Use it
-
-In **Options > Mods > Music packs**: the pack played or the shuffle, how one track gives way to the next (a cut as in the game, or a fade), and
-a page for each pack to listen to its tracks.
-
-It asks for nothing on the Internet.
+| Page | What you find there |
+|---|---|
+| [Adding packs](https://github.com/Lejiww/Triforge-MusicPacks/wiki/Adding-Packs) | Where the packs go, and how their files are named |
+| [Choosing the music](https://github.com/Lejiww/Triforge-MusicPacks/wiki/Choosing-the-Music) | One pack, the shuffle, the volume |
+| [Changes of track](https://github.com/Lejiww/Triforge-MusicPacks/wiki/Changes-of-Track) | The cut and the fades |
+| [The list of tracks](https://github.com/Lejiww/Triforge-MusicPacks/wiki/Track-List) | The 34 tracks of the game and their numbers |
+| [MSU Deluxe packs](https://github.com/Lejiww/Triforge-MusicPacks/wiki/MSU-Deluxe-Packs) | The number of each area, dungeon, house and cave |
+| [Formats and loops](https://github.com/Lejiww/Triforge-MusicPacks/wiki/Formats-and-Loops) | Loop points, and how to make your own pack |
+| [With the Randomizer](https://github.com/Lejiww/Triforge-MusicPacks/wiki/With-the-Randomizer) | The music of each dungeon and boss in the extended packs |
 
 ## Build it
 
-On Windows, with the .NET SDK 9 or newer and Triforge on your computer:
+You need the .NET SDK 9 or newer and Triforge on your computer (Windows, Linux or macOS):
 
 ```
 git clone https://github.com/Lejiww/Triforge-MusicPacks
@@ -53,13 +51,18 @@ dotnet build
 ```
 
 The first build asks where your Triforge is, and makes its own copy of it in `.triforge`. Then `dotnet run` plays the game with the mod, and
-`dotnet publish -p:PublishProfile=Triforge` makes the mod's `.tfmod` file, in `.triforge\Packages`.
+`dotnet publish -p:PublishProfile=Triforge` makes the mod's `.tfmod` file. [Building from source](https://github.com/Lejiww/Triforge-MusicPacks/wiki/Building-from-Source)
+says the rest.
 
-All of it is in `src/MusicPacksMod.cs`. The sound itself is played by Triforge (`Game.Sound.UseMusicPack`,
+All of the code is in `src/MusicPacksMod.cs`. The sound itself is played by Triforge (`Game.Sound.UseMusicPack`,
 [its documentation](https://github.com/Lejiww/Triforge/wiki/GameSound)).
 
-A bug, an idea: the [Discord server](https://discord.gg/kHYyqwqM4s), or the issues of this repository.
+
+## Questions, bugs, ideas
+
+[Questions and problems](https://github.com/Lejiww/Triforge-MusicPacks/wiki/Questions-and-Problems) first, then the
+[Discord server](https://discord.gg/kHYyqwqM4s) or the [issues](https://github.com/Lejiww/Triforge-MusicPacks/issues) of this repository.
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+The code is under the MIT license, see [LICENSE](LICENSE). The music of a pack belongs to its authors.
