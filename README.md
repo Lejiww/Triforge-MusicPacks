@@ -1,4 +1,4 @@
-![Music packs](Package/banner.png)
+<img src="Package/icon.png" alt="Music packs" width="128">
 
 # Music packs
 
